@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1,
+    "num": "01",
+    "title": "3D Product Configurator",
+    "description": "Real-time 3D product viewer with custom shader materials. Deployed on S3 + CloudFront with <50ms global load via edge caching.",
+    "tags": [
+      { "label": "Three.js", "class": "tag-three" },
+      { "label": "S3", "class": "tag-aws" },
+      { "label": "CloudFront", "class": "tag-aws" }
+    ],
+    "link": "#",
+    "cardClass": "card-1"
+  },
+  {
+    "id": 2,
+    "num": "02",
+    "title": "Serverless Auth Platform",
+    "description": "JWT authentication system built entirely on Lambda. Zero cold starts with Provisioned Concurrency. 10k+ users handled with <5ms auth time.",
+    "tags": [
+      { "label": "React", "class": "tag-react" },
+      { "label": "Lambda", "class": "tag-lambda" },
+      { "label": "Node", "class": "tag-node" }
+    ],
+    "link": "#",
+    "cardClass": "card-2"
+  },
+  {
+    "id": 3,
+    "num": "03",
+    "title": "Real-Time Data Globe",
+    "description": "WebSocket-powered 3D globe visualizing live data streams. EC2 backend handles 500+ concurrent WebSocket connections.",
+    "tags": [
+      { "label": "R3F", "class": "tag-three" },
+      { "label": "EC2", "class": "tag-aws" },
+      { "label": "Python", "class": "tag-py" }
+    ],
+    "link": "#",
+    "cardClass": "card-3"
+  },
+  {
+    "id": 4,
+    "num": "04",
+    "title": "Cloud Cost Dashboard",
+    "description": "Internal tool that aggregates AWS billing data across accounts. Lambda pulls Cost Explorer API, EC2 serves the React dashboard.",
+    "tags": [
+      { "label": "AWS", "class": "tag-aws" },
+      { "label": "Node", "class": "tag-node" },
+      { "label": "Lambda", "class": "tag-lambda" }
+    ],
+    "link": "#",
+    "cardClass": "card-4"
+  },
+  {
+    "id": 5,
+    "num": "05",
+    "title": "Shader Art Gallery",
+    "description": "Gallery of 40+ original GLSL shaders — raymarching, noise fields, fluid simulations. A playground for pushing GPU boundaries.",
+    "tags": [
+      { "label": "GLSL", "class": "tag-three" },
+      { "label": "Three.js", "class": "tag-three" },
+      { "label": "React", "class": "tag-react" }
+    ],
+    "link": "#",
+    "cardClass": "card-5"
+  },
+  {
+    "id": 6,
+    "num": "06",
+    "title": "Full-Stack SaaS Boilerplate",
+    "description": "Open-source starter: React on S3/CloudFront, Express on EC2 behind ALB, Lambda for async jobs, RDS for persistence. Star it on GitHub.",
+    "tags": [
+      { "label": "S3", "class": "tag-aws" },
+      { "label": "EC2", "class": "tag-aws" },
+      { "label": "CloudFront", "class": "tag-aws" }
+    ],
+    "link": "#",
+    "cardClass": "card-6"
+  }
+]
